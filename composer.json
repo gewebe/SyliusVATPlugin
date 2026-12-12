@@ -11,7 +11,7 @@
         "symfony/http-client": "^6.4 || ^7.4"
     },
     "require-dev": {
-        "behat/behat": "^3.16",
+        "behat/behat": "^3.22",
         "dbrekelmans/bdi": "^1.4",
         "dmore/behat-chrome-extension": "^1.4",
         "dmore/chrome-mink-driver": "^2.9",
